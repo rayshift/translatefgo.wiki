@@ -19,5 +19,6 @@ Notes:
 *Recompiling the .aar files seems to be hit and miss if Android Studio actually detects changes - clean and rebuild always
 *You can write the binder in C# or Java, I have chosen C#
 *You must wait a little while for the binding to take place after requesting it, if you immediately try accessing the binder object it'll be null and you'll crash. Always check for null.
+*If you're passing lots of data anyway use locks so they don't happen concurrently and you run out of parcel space
 
 I hope to never again have to deal with this.
